@@ -2,12 +2,12 @@
 
 ## Live maps
 1. [zoom.earth](https://zoom.earth)             — The world via live satellite imagery
-2. [flightradar24](https://www.flightradar24.com)  — Every plane currently in the sky
-3. [marinetraffic](https://www.marinetraffic.com)  — All ships at sea in real time
-4. [windy](https://www.windy.com)          — Live map of winds and storms
-5. [lightningmaps](https://www.lightningmaps.org)  — Lightning strikes hitting Earth in real time
+2. [flightradar24.com](https://www.flightradar24.com)  — Every plane currently in the sky
+3. [marinetraffic.com](https://www.marinetraffic.com)  — All ships at sea in real time
+4. [windy.com](https://www.windy.com)          — Live map of winds and storms
+5. [lightningmaps.org](https://www.lightningmaps.org)  — Lightning strikes hitting Earth in real time
 6. [earthquake.usgs](https://earthquake.usgs.gov/earthquakes/map) — Live list of recent earthquakes
-7. [submarinecablemap](https://www.submarinecablemap.com)  — Ocean cables carrying the internet
+7. [submarinecablemap.com](https://www.submarinecablemap.com)  — Ocean cables carrying the internet
 8. [globalnaturewatch.org](https://globalnaturewatch.org/map) 	— Forests disappear from space
 9. [worldometers.info](https://www.worldometers.info) 	— The world's statistics, second by second
 10. [internetlivestats.com](https://www.internetlivestats.com) 	— Current number of tweets and searches being posted
