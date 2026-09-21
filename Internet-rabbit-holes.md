@@ -1,4 +1,4 @@
-Lots of websites to spend hours exploring👇
+Lots of websites to spend hours exploring👇 (Work in Progress)
 
 ## MAPS
 ### Live maps
@@ -21,21 +21,13 @@ Lots of websites to spend hours exploring👇
 * [virtualvacation.us](https://virtualvacation.us) 		— Virtual walks through cities
 * [mapcrunch.com](https://mapcrunch.com) 		— Teleport to a random spot on Earth
 * [atlasobscura.com](https://www.atlasobscura.com) — Catalog of the world's strangest places
----
-## STATISTICS
-* [worldometers.info](https://www.worldometers.info) 	— The world's statistics, second by second
-* [internetlivestats.com](https://www.internetlivestats.com) 	— Current number of tweets and searches being posted
-* [thetruesize.com](https://thetruesize.com) 		— Compare the true sizes of countries
----
-## GAMES
-* [neal.fun](https://neal.fun) — Interactive knowledge experiences
-* [htwins.net/scale2](https://htwins.net/scale2) — Scale journey from atom to universe (Updated HTML5 link)
-* [gapminder.org](https://www.gapminder.org/) — What we mistakenly think we know about the world
+
 ---
 ## SCIENCES
 * [timeanddate.com](https://www.timeanddate.com/) — Time, sunrises, and sky events
 * [sciencedaily.com](https://sciencedaily.com/) — Live stream of science news
 * [arxiv.org](https://arxiv.org/) — Free preprints of scientific papers
+* [simulations4all.com/simulations](https://simulations4all.com/simulations) — Interactive simulations and professional tools for every level.
 
 ### Astronomy
 * [science.nasa.gov/eyes](https://science.nasa.gov/eyes) — Explore the solar system in 3D
@@ -43,6 +35,11 @@ Lots of websites to spend hours exploring👇
 * [images.nasa.gov](https://images.nasa.gov/) — NASA's entire visual archive, free
 * [pudding.cool](https://pudding.cool/) — Visual articles told through data
 * [stellarium-web.org](https://stellarium-web.org) — Real sky map in your browser
+* [neal.fun/asteroid-launcher/](https://neal.fun/asteroid-launcher/) — An asteroid simulator that lets you design your own asteroid and launch it at Earth.
+
+### Solar System simulators:
+* [tycho.io](https://tycho.io/)
+* [wanderstar.space](https://wanderstar.space/)
 
 ### Data Visualization
 * [ourworldindata.org](https://ourworldindata.org/) — The state of the world with real data
@@ -77,3 +74,15 @@ Lots of websites to spend hours exploring👇
 * [musicmap.info](https://musicmap.info/) — Family tree of music genres
 * [app.radiooooo.com](https://app.radiooooo.com/) — Pick a country and decade to listen to that era
 * [listen.hatnote.com](https://listen.hatnote.com/) — Turn Wikipedia edits into audio
+
+---
+## STATISTICS
+* [worldometers.info](https://www.worldometers.info) 	— The world's statistics, second by second
+* [internetlivestats.com](https://www.internetlivestats.com) 	— Current number of tweets and searches being posted
+* [thetruesize.com](https://thetruesize.com) 		— Compare the true sizes of countries
+
+---
+## GAMES
+* [neal.fun](https://neal.fun) — Interactive knowledge experiences
+* [htwins.net/scale2](https://htwins.net/scale2) — Scale journey from atom to universe (Updated HTML5 link)
+* [gapminder.org](https://www.gapminder.org/) — What we mistakenly think we know about the world
