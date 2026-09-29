@@ -1,0 +1,1 @@
+* [Vatican Museums Collections](https://www.museivaticani.va/content/museivaticani/en/collezioni/reparti.html) (Vatican City) — Displaying works from the immense collection amassed by the Catholic Church throughout the centuries, including Roman sculptures and Michelangelo's famous Sistine Chapel ceiling.
