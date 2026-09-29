@@ -1,8 +1,8 @@
-### Arts
+## Arts
 * [Google Arts & Culture](https://artsandculture.google.com/) — Content from over 2,000 leading museums and archives, which have partnered with the _Google Cultural Institute_ to bring the world's treasures online.
 * [WikiArt](https://www.wikiart.org/) — The best place to find art online. Paintings and photographs in a searchable image database with artist biographies and artwork descriptions.
 
-### Museums Collections
+## Museums Collections
 * [Musée du Louvre Collection](https://collections.louvre.fr/en/) (Paris, France) — More than 500,000 works in the _Musée du Louvre_ and _Musée National Eugène-Delacroix_.
 * [The Met Collection](https://www.metmuseum.org/art/collection) (New York City, USA) — Travel around the world and across 5,000 years of history through 490,000+ works of art. The largest museum in the Americas, spanning over 5,000 years of global art, from ancient Egyptian artifacts to modern visual arts.
 * [The British Museum Collection](https://www.britishmuseum.org/collection/) (London, UK) — Explore the _British Museum collection_ and journey through two million years of human history.
