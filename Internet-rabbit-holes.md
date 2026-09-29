@@ -10,6 +10,7 @@ Lots of websites to spend hours exploring👇 (Work in Progress)
 * [earthquake.usgs](https://earthquake.usgs.gov/earthquakes/map) — List of recent earthquakes.
 * [submarinecablemap.com](https://www.submarinecablemap.com) — Ocean cables carrying the internet.
 * [globalnaturewatch.org](https://globalnaturewatch.org/map) — Forests disappear from space.
+* [shademap.app](https://shademap.app/) – Every mountain, building and tree shadow in the world simulated for any date and time.
 
 ### Historic Maps:
 * [oldmapsonline.org](https://www.oldmapsonline.org) — Maps from centuries ago
