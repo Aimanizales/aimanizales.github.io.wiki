@@ -43,11 +43,10 @@ The list below leads directly to each museum's art collection page:
 * Amsterdam: [Rijksmuseum](https://www.rijksmuseum.nl/en/collection) — _The National Museum of the Netherlands_, renowned for its extensive collection of Dutch Golden Age masterpieces, including Rembrandt’s The Night Watch. Search through 840,302 artworks and publications.
 
 ### Spain 🇪🇸
-#### Madrid
-* [Museo del Prado](https://www.museodelprado.es/en/explore-artworks) — Spain’s premier national art museum, featuring an unmatched collection of European art from the 12th to the 19th centuries, highlighting works by Velázquez, Goya, and El Greco.
-* [Museo Nacional Thyssen-Bornemisza](https://www.museothyssen.org/en/collection) – Almost 1000 paintings, spanning the history of art from the late 13th right up until the 20th century.
-* [Museo Reina Sofía](https://www.museoreinasofia.es/en/collections) – 25,000 pieces spanning from the final decades of the 19th century to the present, and focusing both on the history of Spanish art and international art, with a particular emphasis on Latin America.
-* [Guggenheim Bilbao](https://www.guggenheim-bilbao.eus/en/the-collection/works) — Works of art from the mid-twentieth century to the present day.
+* Madrid: [Museo del Prado](https://www.museodelprado.es/en/explore-artworks) — Spain’s premier national art museum, featuring an unmatched collection of European art from the 12th to the 19th centuries, highlighting works by Velázquez, Goya, and El Greco.
+* Madrid: [Museo Nacional Thyssen-Bornemisza](https://www.museothyssen.org/en/collection) – Almost 1000 paintings, spanning the history of art from the late 13th right up until the 20th century.
+* Madrid: [Museo Reina Sofía](https://www.museoreinasofia.es/en/collections) – 25,000 pieces spanning from the final decades of the 19th century to the present, and focusing both on the history of Spanish art and international art, with a particular emphasis on Latin America.
+* Bilbao: [Guggenheim Bilbao](https://www.guggenheim-bilbao.eus/en/the-collection/works) — Works of art from the mid-twentieth century to the present day.
 
 ### Russia 🇷🇺
 * St. Petersburg: [State Hermitage Museum (Государственный Эрмитаж)](https://www.hermitagemuseum.org/explore/artworks?lng=en) — One of the largest and oldest museums in the world, founded by Catherine the Great and set within the opulent Winter Palace.
