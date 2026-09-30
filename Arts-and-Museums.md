@@ -47,17 +47,22 @@ The list below leads directly to each museum's art collection page:
 * [Museo del Prado](https://www.museodelprado.es/en/explore-artworks) — Spain’s premier national art museum, featuring an unmatched collection of European art from the 12th to the 19th centuries, highlighting works by Velázquez, Goya, and El Greco.
 * [Museo Nacional Thyssen-Bornemisza](https://www.museothyssen.org/en/collection) – Almost 1000 paintings, spanning the history of art from the late 13th right up until the 20th century.
 * [Museo Reina Sofía](https://www.museoreinasofia.es/en/collections) – 25,000 pieces spanning from the final decades of the 19th century to the present, and focusing both on the history of Spanish art and international art, with a particular emphasis on Latin America.
+* [Guggenheim Bilbao](https://www.guggenheim-bilbao.eus/en/the-collection/works) — Works of art from the mid-twentieth century to the present day.
 
 ### Russia 🇷🇺
 * St. Petersburg: [State Hermitage Museum (Государственный Эрмитаж)](https://www.hermitagemuseum.org/explore/artworks?lng=en) — One of the largest and oldest museums in the world, founded by Catherine the Great and set within the opulent Winter Palace.
 
 ### Italy 🇮🇹
 * Florence: [Le Gallerie degli Uffizi](https://www.uffizi.it/en/artworks/search) — Collections of the _Uffizi Galleries_, the _Palazzo Pitti_, and _Boboli Gardens_.
-#### Vatican City 🇻🇦
-* Vatican City: [Musei Vaticani](https://www.museivaticani.va/content/museivaticani/en/collezioni/reparti.html) — Displaying works from the immense collection amassed by the Catholic Church throughout the centuries, including Roman sculptures and Michelangelo's famous Sistine Chapel ceiling.
+* Vatican City 🇻🇦: [Musei Vaticani](https://www.museivaticani.va/content/museivaticani/en/collezioni/reparti.html) — Displaying works from the immense collection amassed by the Catholic Church throughout the centuries, including Roman sculptures and Michelangelo's famous Sistine Chapel ceiling.
+* Venice: [Gallerie dell’Accademia](https://www.gallerieaccademia.it/collezioni/) – The most important collection of Venetian and Veneto paintings in the world.
+* [Pinacoteca di Brera](https://pinacotecabrera.org/en/collezioni/collezione-on-line/) — Milan’s premier public art gallery, located in a grand neoclassical palace and holding major Italian masterpieces
 
 ### Egypt 🇪🇬
 * Cairo: [Grand Egyptian Museum (GEM) التحف المصري الكبير](https://gem.eg/collection/) and [GEM Artefacts](https://gem.eg/en/collection/artefacts) – GEM collections dating from the Prehistoric until the Roman Period.
+
+### Qatar 🇶🇦
+* [Qatar Museums](https://collections.qm.org.qa/en/objects) — Collections of the _Museum of Islamic Art_, _National Collection of Qatar_, _Mathaf: Arab Museum of Modern Art_, _3-2-1 Qatar Olympic and Sports Museum_ and _National Museum of Qatar_.
 
 ### Mexico 🇲🇽
 * DF: [Museo Nacional de Antropología (MNA)](https://mna.inah.gob.mx/colecciones_arqueologia.php) –
